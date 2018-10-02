@@ -1,14 +1,14 @@
-**Introduction**
+### Introduction
 * What is Tomato?
 * What is Functional test?
 * Getting Started
 
-**Resources**
+### Resources
 * Database SQL
 * Message Queue
 * HTTP Server
 * HTTP Client
 
-**Others**
+### Others
 * Integration with CI
 * Code Coverage
